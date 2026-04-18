@@ -1,0 +1,12 @@
+// data/donors.txt
+ID,Name,BloodType,Latitude,Longitude,LastDonationDate,Phone
+1,Kamal Perera,A+,6.9271,79.8612,2023-08-15,0712345678
+2,Nimali Silva,A-,6.9035,79.8608,2023-10-20,0723456789
+3,Sunil Jayawardena,B+,6.9145,79.9724,2023-07-10,0734567890
+4,Deepani Fernando,B-,6.8965,79.8545,2023-11-05,0745678901
+5,Ranjan Weerasinghe,AB+,6.9355,79.8455,2023-06-25,0756789012
+6,Kumari Dissanayake,AB-,6.8785,79.8705,2023-09-30,0767890123
+7,Saman Rathnayake,O+,6.8905,79.8855,2023-12-01,0778901234
+8,Champa Wickramasinghe,O-,6.9105,79.8305,2023-08-10,0789012345
+9,Mahesh Gunawardena,A+,6.9505,79.8605,2023-10-15,0790123456
+10,Priyani Rajapakse,O+,6.8705,79.8905,2023-11-20,0701234567
